@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo dashboard · Kanalkompass</title><link rel="stylesheet" href="style.css"></head><body>
+<header><strong>Kanalkompass</strong>
+  <nav><a href="index.html">Home</a><a href="dashboard.html">Demo dashboard</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</header>
+<main>
+<div id="gate"><div class="card"><h2>Before you continue</h2>
+  <p>Kanalkompass uses YouTube API Services. To use the dashboard, agree to the <a href="terms.html">Terms of Service</a> (which include the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>) and the <a href="privacy.html">Privacy Policy</a> (which links the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>).</p>
+  <label><input type="checkbox" id="agree"> I agree</label><p><button id="go" disabled>Continue</button></p>
+  <p class="legend">Your choice is not stored; you will be asked again on your next visit.</p></div></div>
+<h1>Demo dashboard</h1>
+<div class="banner"><strong>Synthetic demo data.</strong> No real channel appears here. On YouTube API data these calculations run only after YouTube API Services approves our derived-metrics use case.</div>
+<p class="legend"><span class="tag">YouTube API</span> raw value as YouTube would return it (here: synthetic) · <span class="tag calc">calculated</span> produced by Kanalkompass, <strong>not from YouTube</strong></p>
+<h2>Niche scores <span class="tag calc">calculated</span></h2><div class="grid" id="niches"></div>
+<h2>Competitors in a niche</h2>
+<a class="yt-badge" href="https://www.youtube.com/" rel="noopener" title="YouTube"><img src="img/developed-with-youtube.png" alt="Developed with YouTube" width="280" height="100"></a>
+<p><select id="pick"></select></p>
+<div class="scroll"><table id="comp"></table></div>
+<h2>Monthly views gained, last 36 months <span class="tag calc">calculated</span></h2>
+<div class="card"><svg id="chart" viewBox="0 0 900 300" width="100%" role="img" aria-label="Monthly views gained per channel"></svg><div id="keys" class="legend"></div></div>
+<h2>Top outliers <span class="tag calc">calculated</span></h2>
+<div class="scroll"><table id="out"></table></div>
+<h2>Method <span class="tag calc">calculated</span></h2><div class="card" id="method"></div>
+<h2>Method check on the synthetic data</h2><div class="card" id="check"></div>
+</main>
+<script src="data/dashboard.js"></script>
+<script src="dashboard.js"></script>
+<footer>
+  <a class="yt-badge" href="https://www.youtube.com/" rel="noopener" title="YouTube"><img src="img/developed-with-youtube.png" alt="Developed with YouTube" width="280" height="100"></a>
+  <p>Kanalkompass uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p>Metrics marked "calculated" are produced by Kanalkompass and are <strong>not from YouTube</strong>. Kanalkompass is not affiliated with or endorsed by YouTube or Google.</p>
+  <p>Operated by Adil Moin, Pakistan · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · Contact: <a href="mailto:moinadil57@gmail.com">moinadil57@gmail.com</a></p>
+</footer>
+</body></html>

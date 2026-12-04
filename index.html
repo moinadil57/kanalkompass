@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home · Kanalkompass</title><link rel="stylesheet" href="style.css"></head><body>
+<header><strong>Kanalkompass</strong>
+  <nav><a href="index.html">Home</a><a href="dashboard.html">Demo dashboard</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</header>
+<main>
+<h1>Channel research for creators, in any language and niche</h1>
+<p>Kanalkompass is a free research tool built and operated by Adil Moin, an independent developer in Pakistan. It uses public data from the YouTube Data API to help creators see which topics and formats work for comparable channels in their own language and niche, so they can plan better original videos.</p>
+<div class="grid">
+  <div class="card"><h3>Outlier detection</h3><p>Finds videos that did far better than the uploads around them on the same channel, adjusted for age.</p></div>
+  <div class="card"><h3>Niche score</h3><p>A 0–100 heuristic combining a niche's view growth with how often its channels produce outliers.</p></div>
+  <div class="card"><h3>Competitor comparison</h3><p>Ranks a small, user-chosen set of channels in one niche, for planning content, never for "battles".</p></div>
+  <div class="card"><h3>Trend history</h3><p>Monthly view and subscriber history, kept within YouTube's storage limits. History starts on the day storage begins: missing months stay empty and are never estimated.</p></div>
+</div>
+<div class="banner">Status: prototype. Calculated metrics are shown here only on <strong>synthetic demo data</strong>. They will be computed on YouTube API data only after YouTube API Services approves the derived-metrics use case.</div>
+<h2>How it works</h2>
+<ol>
+  <li>The operator defines niches: a language and a list of comparable channels (the demo shows German, English, Spanish and Urdu niches).</li>
+  <li>Kanalkompass reads public channel and video statistics through the official YouTube Data API v3 (channels.list, playlistItems.list, videos.list).</li>
+  <li>It calculates the metrics above, labels each one "calculated, not from YouTube", and shows its method next to it.</li>
+  <li>Data is deleted or refreshed on the schedule in the <a href="privacy.html">Privacy Policy</a>.</li>
+</ol>
+<p><a href="dashboard.html">Open the demo dashboard →</a></p>
+</main>
+<footer>
+  <a class="yt-badge" href="https://www.youtube.com/" rel="noopener" title="YouTube"><img src="img/developed-with-youtube.png" alt="Developed with YouTube" width="280" height="100"></a>
+  <p>Kanalkompass uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p>Metrics marked "calculated" are produced by Kanalkompass and are <strong>not from YouTube</strong>. Kanalkompass is not affiliated with or endorsed by YouTube or Google.</p>
+  <p>Operated by Adil Moin, Pakistan · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · Contact: <a href="mailto:moinadil57@gmail.com">moinadil57@gmail.com</a></p>
+</footer>
+</body></html>

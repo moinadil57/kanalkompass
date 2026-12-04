@@ -1,0 +1,26 @@
+:root{--ink:#1d2330;--muted:#5b6475;--line:#d9dde5;--bg:#f7f8fa;--accent:#1f5fbf;--warn:#9a5b00}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+header,main,footer{max-width:1040px;margin:0 auto;padding:16px 20px}
+header{display:flex;gap:20px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+header strong{font-size:20px;margin-right:auto}nav a{margin-left:16px;color:var(--accent);text-decoration:none}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;margin-top:40px}
+footer a{color:var(--accent)}h1{font-size:28px;margin:.6em 0 .3em}h2{font-size:21px;margin-top:1.6em}
+.banner{background:#fff4df;border:1px solid #f0c77a;color:var(--warn);padding:10px 14px;border-radius:6px;margin:14px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px}
+.score{font-size:34px;font-weight:700}.tag{display:inline-block;font-size:12px;padding:2px 7px;border-radius:10px;border:1px solid var(--line);color:var(--muted)}
+.tag.calc{border-color:#b9c9ea;color:var(--accent)}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:right}
+th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-weight:600}
+.legend{font-size:13px;color:var(--muted)}
+/* white 'Developed with YouTube' badge: unmodified file, dark background for contrast (branding guidelines allow choosing the background) */
+.yt-badge{display:inline-block;background:#1d2330;border-radius:6px;line-height:0}.yt-badge img{height:100px;width:auto} /* brand.youtube/youtube-logo: logo height never below 100px on screen */
+#gate{position:fixed;inset:0;background:rgba(20,25,35,.55);display:flex;align-items:center;justify-content:center}
+#gate .card{max-width:520px;margin:16px;max-height:90vh;overflow:auto}button{background:var(--accent);color:#fff;border:0;border-radius:6px;padding:9px 16px;font-size:15px;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}select{font-size:15px;padding:4px}
+
+/* phones: wide tables scroll inside their box instead of widening the page */
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+img,svg{max-width:100%}
+@media (max-width:600px){header,main,footer{padding:12px 14px}h1{font-size:24px}nav a{margin:0 14px 0 0}.score{font-size:28px}th,td{padding:6px}}
+main,footer{overflow-wrap:anywhere} /* long URLs (revocation link) must wrap on phones */
