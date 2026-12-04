@@ -37,4 +37,4 @@ $("#method").innerHTML = "<ul>" + Object.entries(D.method).map(([k, v]) => `<li>
 const c = D.check;
 $("#check").textContent = `This demo dataset contains ${c.planted_found + c.planted_missed} planted breakout videos with 100+ views. ` +
   `The method flagged ${c.planted_found} of them and missed ${c.planted_missed}; it also flagged ${c.unplanted_flagged} videos that were not planted ` +
-  `(most of them really reached 2x by random spread). Full 30-seed test: application/OUTLIER_TEST.md in the project.`;
+  `(most of them really reached 2x by random spread).`;
